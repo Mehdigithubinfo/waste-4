@@ -1,0 +1,32 @@
+<div class="main-container">
+  <div class="container">
+    <h1>OTP Verification</h1>
+    <div class="container-items img">
+      <img src="verify.jpg" alt="Verification" />
+    </div>
+    <div class="caption">
+      <p>
+        Please check your email
+        <span> Enter the code sent to your email in the box below. </span>
+      </p>
+    </div>
+
+    <div class="otp-input">
+      <input #otpInput type="text" maxlength="1" />
+      <input #otpInput type="text" maxlength="1" />
+      <input #otpInput type="text" maxlength="1" />
+      <input #otpInput type="text" maxlength="1" />
+    </div>
+
+    <div class="container-items btn">
+      <button class="test secondary">Cancel</button>
+      <button class="test primary" routerLink="/otpverification/verify">
+        Verify
+      </button>
+    </div>
+
+    <div class="resend">
+      Didn’t receive the code? <a href="#">Resend Code</a>
+    </div>
+  </div>
+</div>

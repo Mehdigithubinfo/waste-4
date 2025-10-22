@@ -1,0 +1,98 @@
+<div class="starter-container">
+  <mat-stepper class="custom-stepper">
+    <!-- Step 1 -->
+    <mat-step [stepControl]="firstFormGroup">
+      <div class="step-container">
+        <div class="step-image">
+          <img
+            src="starter-img (1).jpg"
+            alt="Waste management illustration 1"
+          />
+        </div>
+        <div class="step-content">
+          <h1>We're Driving Sustainability</h1>
+          <p>
+            We’re working toward a future where materials are repurposed, energy
+            is renewable and communities are thriving. Learn more in the 2025
+            Sustainability Report.
+          </p>
+        </div>
+      </div>
+      <div class="step-actions">
+        <button mat-button matStepperNext class="btn-primary">Next</button>
+      </div>
+    </mat-step>
+    <!-- Step 2 -->
+    <mat-step [stepControl]="secondFormGroup">
+      <div class="step-container">
+        <div class="step-image">
+          <img
+            src="starter-img (2).jpg"
+            alt="Waste management illustration 2"
+          />
+        </div>
+        <div class="step-content">
+          <h1>We're Driving Sustainability</h1>
+          <p>
+            We’re working toward a future where materials are repurposed, energy
+            is renewable and communities are thriving. Learn more in the 2025
+            Sustainability Report.
+          </p>
+        </div>
+      </div>
+      <div class="step-actions">
+        <button mat-button matStepperPrevious class="btn-secondary">
+          Back
+        </button>
+        <button mat-button matStepperNext class="btn-primary">Next</button>
+      </div>
+    </mat-step>
+    <!-- Step 3 -->
+    <mat-step [stepControl]="secondFormGroup">
+      <div class="step-container">
+        <div class="step-image">
+          <img
+            src="starter-img (3).jpg"
+            alt="Waste management illustration 3"
+          />
+        </div>
+        <div class="step-content">
+          <h1>We're Driving Sustainability</h1>
+          <p>
+            We’re working toward a future where materials are repurposed, energy
+            is renewable and communities are thriving. Learn more in the 2025
+            Sustainability Report.
+          </p>
+        </div>
+      </div>
+      <div class="step-actions">
+        <button mat-button matStepperPrevious class="btn-secondary">
+          Back
+        </button>
+        <button mat-button matStepperNext class="btn-primary">Next</button>
+      </div>
+    </mat-step>
+    <!-- Step 4 -->
+    <mat-step [stepControl]="secondFormGroup">
+      <div class="step-container">
+        <div class="step-image">
+          <img
+            src="starter-img (4).jpg"
+            alt="Waste management illustration 4"
+          />
+        </div>
+        <div class="step-content">
+          <h1>We're Driving Sustainability</h1>
+          <p>
+            We’re working toward a future where materials are repurposed, energy
+            is renewable and communities are thriving. Learn more in the 2025
+            Sustainability Report.
+          </p>
+        </div>
+      </div>
+      <div class="step-actions">
+        <button routerLink="/account/signin" class="btn-primary">Done</button>
+      </div>
+    </mat-step>
+  </mat-stepper>
+</div>

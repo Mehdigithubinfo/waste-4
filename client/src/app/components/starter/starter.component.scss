@@ -1,0 +1,186 @@
+.starter-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-evenly;
+  height: 100vh;
+  width: 100%;
+  background: #fff;
+}
+
+.mat-step-header {
+  -webkit-tap-highlight-color: #009e3a !important;
+  
+}
+
+::ng-deep .mat-horizontal-stepper-header-container{
+  width: 50% !important;
+}
+.custom-stepper{
+  background: #fff !important;
+}
+
+::ng-deep .mat-stepper-horizontal-line{
+  border-color: transparent !important;
+}
+
+::ng-deep .mat-horizontal-stepper-header-container {
+  width: 93%;
+  margin: 0 auto;
+  }
+
+  // Step Icons
+::ng-deep .mat-step-icon {
+  background: #d1d5db !important; /* neutral gray */
+  color: #fff !important;
+  transition: all 0.3s ease;
+
+}
+
+::ng-deep .mat-step-icon-selected {
+  background: linear-gradient(135deg, #77dd77, #03a103) !important;
+  box-shadow: 0 0 10px rgba(3, 161, 3, 0.3);
+}
+
+// Accessibility: hover/focus states
+::ng-deep .mat-step-header:hover,
+::ng-deep .mat-step-header:focus,
+::ng-deep .mat-step-header:active {
+  background: transparent !important;
+}
+
+// Step Container
+.step-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  min-height: 55vh;
+  padding: 1rem;
+}
+
+.step-image {
+  width: 100%;
+  max-width: 350px;
+  object-fit: contain;
+  mix-blend-mode: multiply;
+  border-radius: 1rem;
+  transition: transform 0.4s ease;
+}
+
+// Image styling
+.step-image img {
+  width: 100%;
+  height: auto;
+}
+
+// Content styling
+.step-content h1 {
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: #03a103;
+  font-size: 3rem;
+  font-weight: bold;
+  background: linear-gradient(270deg, #77dd77, #009e3a, #39b3ff, #4ade80);
+  background-size: 600% 600%;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: gradientMove 6s ease infinite;
+  line-height: 1.3;
+}
+
+@keyframes gradientMove {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+.step-content p {
+  font-size: 0.8rem;
+  color: #666;
+  line-height: 1.6;
+  max-width: 500px;
+  margin: 0 auto;
+  padding: 20px 0.5rem;
+} 
+
+// Buttons
+.step-actions {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+.btn-primary,
+.btn-secondary {
+  padding: 12px 30px;
+  font-size: 1rem;
+  border: none;
+  border-radius: 50px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.btn-primary {
+  background: linear-gradient(135deg, #77dd77, #03a103);
+  color: #fff;
+  box-shadow: 0 6px 15px rgba(3, 161, 3, 0.25);
+}
+.btn-primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 18px rgba(3, 161, 3, 0.35);
+}
+.btn-secondary {
+  background: #e5e7eb;
+  color: #333;
+}
+.btn-secondary:hover {
+  background: #d1d5db;
+} 
+
+// Responsiveness
+@media (max-width: 768px) {
+  .step-container {
+    padding: 1rem 0.5rem;
+  }
+  .step-content h1 {
+    font-size: 1.8rem;
+    padding: 5px;
+  }
+.step-content p {
+    font-size: 0.72rem;
+  }
+}
+
+@media (max-width: 480px) {
+
+  ::ng-deep .mat-horizontal-stepper-header-container{
+  width: 100% !important;
+}
+
+  .starter-container{
+    height: 100vh;
+    overflow: auto;
+  }
+  .step-image img {
+    width: 90%;
+  }
+  .starter-container{
+  width: 100%;
+  margin: 0 auto;
+  padding: 5px;
+  overflow: hidden;
+  height: 100vh;
+}
+ .step-content h1 {
+    font-size: 1.5rem;
+    padding: 5px;
+  }
+}

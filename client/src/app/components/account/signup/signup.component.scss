@@ -1,0 +1,260 @@
+/* ===========================
+   Page container
+   =========================== */
+.main-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100svh;
+  padding: clamp(8px, 2vw, 24px);
+  font-family: "Segoe UI", Roboto, sans-serif;
+  background:
+    radial-gradient(1200px 500px at 10% -10%, rgba(102, 224, 143, 0.25), transparent 60%),
+    radial-gradient(900px 450px at 110% 120%, rgba(44, 207, 99, 0.18), transparent 60%),
+    linear-gradient(180deg, #f8fff9 0%, #ffffff 60%);
+  animation: bgFloat 18s ease-in-out infinite alternate;
+}
+
+@keyframes bgFloat {
+  0%   { background-position: 0 0, 0 0, 0 0; }
+  100% { background-position: 4% 1%, -3% 2%, 0 0; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .main-container { animation: none; }
+}
+
+/* ===========================
+   Card (glass + responsive)
+   =========================== */
+.container {
+  width: min(96%, 440px);
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+  padding: clamp(1.25rem, 3.2vw, 2rem) clamp(1rem, 3vw, 1.75rem);
+  border-radius: 20px;
+  background: #ffffffe6 !important;
+  border: 1px solid rgba(44, 207, 99, 0.10);
+  box-shadow: 0 20px 40px rgba(16, 122, 58, 0.16);
+  backdrop-filter: saturate(115%) blur(8px);
+  text-align: center;
+}
+
+/* Tighten on very small screens */
+@media (max-width: 420px) {
+  .container {
+    width: 100%;
+    padding: 1rem 0.9rem;
+    border-radius: 16px;
+    box-shadow: 0 8px 20px rgba(16, 122, 58, 0.12);
+  }
+}
+
+/* ===========================
+   Title & subtitle
+   =========================== */
+.title h1 {
+  margin: 0 0 0.4rem 0;
+  font-size: clamp(1.35rem, 2.8vw, 1.8rem);
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  color: #3a413e !important;
+}
+.title span,
+.input span {
+  display: block;
+  margin: 0.25rem 0 0.75rem;
+  color: #6a726f;
+  font-size: 0.98rem;
+  line-height: 1.5;
+}
+
+/* Optional image holder (kept compatible with your HTML) */
+.img {
+  width: 150px;
+  height: 150px;
+  margin: 0 auto 0.75rem;
+  border-radius: 20px;
+  background: linear-gradient(145deg, rgba(102, 224, 143, 0.25), rgba(44, 207, 99, 0.15));
+  display: grid;
+  place-items: center;
+  img {
+    width: 100%; height: 100%; object-fit: contain;
+    filter: drop-shadow(0 6px 18px rgba(44,207,99,0.25));
+  }
+}
+
+/* ===========================
+   Form spacing
+   =========================== */
+.example-form {
+  display: grid;
+  gap: 0.9rem;
+}
+.example-form .example-full-width {
+  width: 100%;
+}
+
+/* ===========================
+   Angular Material overrides
+   (kept scoped; no HTML edits)
+   =========================== */
+::ng-deep .mat-mdc-text-field-wrapper {
+  border-radius: 12px !important;
+  background: #fff !important;
+  transition: box-shadow 0.25s ease, transform 0.1s ease;
+  box-shadow: 0 0 0 0 rgba(44, 207, 99, 0);
+}
+::ng-deep .mat-mdc-text-field-wrapper:hover {
+  box-shadow: 0 6px 18px rgba(16, 122, 58, 0.06);
+}
+
+/* Outline & focus color */
+::ng-deep .mdc-notched-outline__leading,
+::ng-deep .mdc-notched-outline__trailing,
+::ng-deep .mdc-notched-outline__notch {
+  border-color: rgba(30, 135, 79, 0.22) !important;
+}
+
+::ng-deep .mat-mdc-form-field.mat-focused .mdc-notched-outline__leading,
+::ng-deep .mat-mdc-form-field.mat-focused .mdc-notched-outline__trailing,
+::ng-deep .mat-mdc-form-field.mat-focused .mdc-notched-outline__notch {
+  border-color: #24a455 !important;
+  box-shadow: none !important; 
+}
+
+/* Input text & placeholder */
+.example-full-width {
+  mat-label { font-weight: 500; color: #1b1f1e; }
+  input[matInput] {
+    font-size: 1rem;
+    transition: transform 0.08s ease;
+    &:focus { outline: none; }
+  }
+  mat-hint {
+    font-size: 12px; color: #6a726f;
+  }
+  mat-error {
+    font-size: 13px; font-weight: 600; color: #e53935;
+  }
+}
+
+/* Center hints under field (keeps your behavior) */
+::ng-deep .mat-mdc-form-field-hint-spacer {
+  flex-grow: 0 !important; flex-shrink: 0 !important; flex-basis: 0 !important;
+}
+::ng-deep .mat-mdc-form-field-hint-wrapper { justify-content: center; }
+
+/* ===========================
+   CTA buttons
+   =========================== */
+.btn {
+  display: grid;
+  gap: 12px;
+  width: 100%;
+  margin-top: 0.25rem;
+}
+
+/* Base pill button */
+.test {
+  width: 70%;
+  max-width: 320px;
+  margin: 0.25rem auto 0;
+  padding: 14px 18px;
+  font-size: 16px;
+  font-weight: 700;
+  border-radius: 999px;
+  border: 1px solid transparent;
+  cursor: pointer;
+  transition: transform 0.08s ease, box-shadow 0.25s ease, background 0.3s ease, color 0.3s ease;
+  will-change: transform;
+}
+
+/* Primary (green) – gradient & glow */
+.test.primary {
+   background-color: #77dd77 !important;
+  color: #fff !important;
+  box-shadow: 0 8px 22px rgba(44, 207, 99, 0.28);
+}
+.test.primary:hover {
+  box-shadow: 0 12px 28px rgba(44, 207, 99, 0.32);
+}
+.test.primary:active {
+  transform: translateY(0);
+  box-shadow: 0 6px 16px rgba(44, 207, 99, 0.28);
+}
+.test.primary:disabled {
+  opacity: 0.6; cursor: not-allowed;
+  box-shadow: none;
+}
+
+/* Secondary (kept if you use it) */
+.test.secondary {
+  background: #f6f6f6; color: #1b1f1e;
+  border-color: #eaeaea;
+}
+.test.secondary:hover {
+  background: #ececec; transform: translateY(-1px);
+}
+
+/* ===========================
+   Links & helper text
+   =========================== */
+.text-center {
+  color: #3a413e;
+  padding: 0.6rem 0 0.2rem;
+  font-size: 0.95rem;
+}
+.hover {
+  font-weight: 800;
+  color: green;
+  text-decoration: none;
+}
+.hover:hover {
+  text-decoration: underline !important;
+  text-decoration-color: green;
+}
+
+/* ===========================
+   Tiny polish for very small screens
+   =========================== */
+@media (max-width: 480px) {
+  .container {
+    border: 1px solid rgba(44, 207, 99, 0.08);
+    box-shadow: 0 4px 14px rgba(16, 122, 58, 0.10);
+  }
+  .test { max-width: 100%; }
+  .title h1 { font-size: 1.35rem; }
+  .title span, .input span { font-size: 0.94rem; }
+  .img { width: 130px; height: 130px; }
+}
+
+/* ===========================
+   Optional: dark mode
+   =========================== */
+@media (prefers-color-scheme: dark) {
+  :root {
+    --card-bg: rgba(22, 26, 24, 0.75);
+  }
+  .main-container {
+    background:
+      radial-gradient(1200px 500px at 10% -10%, rgba(102, 224, 143, 0.12), transparent 60%),
+      radial-gradient(900px 450px at 110% 120%, rgba(44, 207, 99, 0.10), transparent 60%),
+      linear-gradient(180deg, #0f1412 0%, #0b0f0e 60%);
+  }
+  .container {
+    border-color: rgba(44, 207, 99, 0.16);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.35);
+    color: #e7f6ec;
+  }
+  .title h1 { color: #d1ffe0; }
+  .text-center { color: #b9c7c0; }
+  .hover { color: #66e08f; }
+  ::ng-deep .mat-mdc-text-field-wrapper { background: rgba(255,255,255,0.04) !important; }
+  ::ng-deep .mdc-notched-outline__leading,
+  ::ng-deep .mdc-notched-outline__trailing,
+  ::ng-deep .mdc-notched-outline__notch {
+    border-color: rgba(170, 255, 205, 0.25) !important;
+  }
+}

@@ -1,0 +1,213 @@
+.main-container {
+  display: flex;
+  justify-content: center;
+  height: 100vh;
+  background: #fff;
+  font-family: "Segoe UI", Roboto, sans-serif;
+  padding: 5px;
+}
+
+.container {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  width: 95%;
+  max-width: 400px;
+  padding: 2rem 1.5rem;
+  background: #fff;
+  border-radius: 0.5rem;
+  text-align: center;
+  background: linear-gradient(90deg, #77dd77 50%, #d1ffd1 50%);
+
+}
+
+h1 {
+  margin-bottom: 15px;
+  color: #77dd77;
+  letter-spacing: 0.12rem;
+  padding: 10px;
+  background: #fff;
+  border-radius: 1rem;
+ box-shadow: rgba(50, 50, 93, 0.25) 0px 50px 100px -20px, rgba(0, 0, 0, 0.3) 0px 30px 60px -30px;
+}
+
+::ng-deep .mat-icon{
+  fill: green !important;
+  color: #77dd77;
+  background: #fff;
+  border-radius: 100px;
+  font-size: 5rem;
+  padding: 50px !important;
+  display: flex !important;
+  justify-content: center;
+  align-items: center !important;
+  margin: 10px auto;
+  box-shadow: 0 0 10px 0 #77dd77;
+}
+
+p {
+  margin-bottom: 20px;
+  font-size: 1.8rem;
+  color: #fff !important;
+  padding: 0.4rem;
+  font-weight: 500;
+
+  span{
+   display: block;
+    padding: 12px 5px;
+    font-size: 0.8rem;
+    color: #888;
+    font-weight: 400;
+  }
+}
+
+span {
+  font-size: 0.67rem;
+  display: block;
+  color: #333;
+}
+
+.otp-input {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 20px;
+  width: 85%;
+  margin: 20px auto;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.otp-input input {
+  width: 45px;
+  height: 50px;
+  text-align: center;
+  font-size: 18px;
+  outline: none;
+  transition: border 0.3s;
+  border-top: 0;
+  border-right: 0;
+  border-left: 0;
+  border-color: #aaa;
+}
+
+.otp-input input:focus {
+  // border: 2px solid #77dd77;
+  border-color: #77dd77;
+
+}
+
+.resend {
+  margin-top: 25px;
+  font-size: 14px;
+}
+
+.resend a {
+  color: #77dd77;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.resend a:hover {
+  text-decoration: underline;
+}
+
+.btn {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-top: 1.5rem;
+  width: 100%;
+}
+
+.test {
+  padding: 14px 20px;
+  font-size: 16px;
+  font-weight: 600;
+  border: none;
+  border-radius: 50px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  width: 70%;
+  margin: 0 auto;
+}
+
+.test.primary {
+    border: 1px solid #77dd77 !important;
+    background-color: #fff !important;
+  color: #77dd77 !important;
+    box-shadow: 0 6px 15px rgba(3, 161, 3, 0.25);
+}
+.test.primary:hover {
+  background-color: #77dd77 !important;
+  color: #fff !important;
+}
+.test.secondary {
+    background-color: #ff0000 !important;
+  color: #fff !important;
+    box-shadow: 0 6px 15px rgba(161, 3, 3, 0.25);
+    border: 1px solid #ff0000 !important;
+}
+
+.test.secondary:hover {
+  background-color: #fff !important;
+  color: #ff0000 !important;
+}
+
+.caption {
+  background-color: #77dd7748;
+  border-radius: 1rem;
+  backdrop-filter: blur(12px);
+box-shadow: 0 0 35px #77dd77;  
+padding: 15px 35px;
+
+p{
+  color: #004d00 !important;
+}
+
+.cantinue {
+  font-size: 1rem;
+}
+}
+
+@media (max-width: 480px) {
+
+  .container {
+ box-shadow: rgba(50, 50, 93, 0.25) 0px 50px 100px -20px, rgba(0, 0, 0, 0.3) 0px 30px 60px -30px;
+
+}
+
+h1 {
+  font-size: 1.5rem;
+}
+
+p {
+  font-size: 1.2rem;
+}
+
+span {
+  font-size: 0.55rem !important;
+}
+
+::ng-deep .mat-icon{
+  fill: #fff !important;
+  color: #fff;
+  background: #77dd77;
+  border-radius: 100px;
+  font-size: 5rem;
+  padding: 50px !important;
+  display: flex !important;
+  justify-content: center;
+  align-items: center !important;
+  margin: 10px auto;
+}
+
+p.cantinue{
+  color: #77dd77 !important;
+}
+
+.caption {
+  padding: 10px 25px;
+}
+
+}
